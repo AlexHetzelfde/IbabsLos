@@ -1,5 +1,191 @@
 [
   {
+    "id": "c06c71f5-ebe0-46a7-8327-fcffa587c439",
+    "titel": "Stedelijke aanpak explosief geweld",
+    "type": "Raadsinformatiebrief",
+    "datum": "2026-12-15",
+    "portefeuillehouder": "Hamming, J.",
+    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/c06c71f5-ebe0-46a7-8327-fcffa587c439",
+    "pdf_url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Document/c06c71f5-ebe0-46a7-8327-fcffa587c439?documentId=17e0dfe3-831c-4565-8d28-79fa4d3a751a",
+    "tekst": "MOZARD ZAAKNUMMER PAGINA gemeente Zaanstad \n10840247   1/3  \n \n \nBurgemeester Raadsinformatiebrief1 \n \nOnderwerp Uitkomsten analyse explosief geweld \nPortefeuillehouder J. Hamming   \nPortefeuille Openbare Orde en Veiligheid  \n \nAan de leden van de gemeenteraad Zaanstad, \n \nInleiding \nMet deze brief informeert de burgemeester u over de uitkomsten van de analyse over het \nexplosief geweld in Zaanstad. In een relatief korte periode in de afgelopen zomer vonden \nmeerdere (pogingen tot) explosies en een schietincident in de gemeente plaats. Deze \ngebeurtenissen hebben grote impact gehad op inwoners, ondernemers en buurten en hebben \ngeleid tot gevoelens van onveiligheid, materiële schade en maatschappelijke onrust. Daarom \nwerken wij in 2027 aan een aanpak van explosief geweld waarin bestaande activiteiten \nworden geïntensiveerd en beter met elkaar worden verbonden. \n \nToelichting \nDe analyse is opgedeeld in twee delen. Voor u ligt het eerste deel, namelijk het gemeentelijke \nbeeld. In het gemeentelijke beeld wordt met name ingegaan op de betrokken locaties en \nbewoners. Voor het tweede deel van de analyse heeft gemeente Zaanstad een uitvraag \ngedaan bij de politie, naar de verdachten en betrokken personen die zij in beeld hebben van \nde aanslagen. Wanneer de uitvraag door de politie is afgerond kan op een later moment een \nverdieping gegeven worden op het gebied van daderprofielen, de rol van jonge verdachten en \nmogelijk achterliggen conflicten.  \n \nVoor het eerste deel, het gemeentelijk beeld van de explosies in 2026, is een analyse \nuitgevoerd van 17 incidenten, waarbij is aangesloten bij de landelijke definitie van aanslagen \nmet explosieven van het Ministerie van Justitie en Veiligheid en de Politie: \"Aanslagen met \nexplosieven worden gedefinieerd als situaties waarin een explosief wordt geplaatst, gericht op \neen specifiek object of subject, met als ogenschijnlijk doel intimidatie of bedreiging. Het maakt \nhierbij niet uit of het explosief daadwerkelijk is afgegaan.” Poging tot een aanslag met een \nexplosief maakt daarmee deel uit van deze analyse. \nTer duiding van de lokale situatie zijn de bevindingen afgezet tegen landelijke ontwikkelingen.  \nPer incident is een informatiebeeld opgesteld op basis van gemeentelijke bronnen en \nregisters, waarbij ook relevante personen, adressen en gebeurtenissen buiten Zaanstad zijn \nbetrokken om eventuele verbanden inzichtelijk te maken. Op basis van deze informatie is een \ndataset samengesteld waarmee overeenkomsten, achterliggende conflicten en onderlinge \nrelaties tussen incidenten konden worden onderzocht.  \nDe analyse richt zich op locatiekenmerken, betrokkenheid van bedrijven en kwetsbare \nbranches, de mate waarin locaties of betrokkenen eerder in beeld waren bij de overheid, de \naard van onderliggende conflicten en de vraag in hoeverre incidenten met elkaar \nsamenhangen. Hoewel het aantal incidenten te beperkt is voor statistisch significante \nconclusies, biedt de analyse waardevolle inzichten in patronen, netwerken en \nhandelingsperspectieven voor de aanpak van explosiegeweld. \n \nDe cijfers in beeld (bron: Gemeentelijk Beeld - Aanslagen met Explosieven Zaanstad 2026) \nIn 2026 vonden in Zaanstad in totaal 17 aanslagen of pogingen daartoe plaats op 16 \nverschillende locaties. Hiermee wordt bevestigd dat dit geen probleem is van één wijk of één \ndoelgroep. De incidenten concentreerden zich met name in de zomermaanden, waarbij alleen \n \n1Op deze raadsinformatiebrief volgt geen actie van de Agendacommissie. Wanneer u een onderwerp hieruit wilt \nbespreken dan kunt u dit doen door een raadsinstrument in te zetten. Bijvoorbeeld een rondvraag (primair gericht \naan het college van B&W of een agenda-initiatief (primair gericht aan de collega fracties)). Vermeld altijd in het \nraadsinstrument: wat u wilt bespreken inclusief een korte concrete toelichting.   \nMOZARD ZAAKNUMMER PAGINA gemeente Zaanstad \n10840247   2/3  \n \n \nal in augustus zes aanslagen plaatsvonden. In een periode van vijf dagen werden zelfs vier \naanslagen gepleegd.   \n \nVan de zestien getroffen locaties betroffen veertien woningen (87%) en twee niet-woningen \n(13%), namelijk een winkelpand en een horecalocatie. Hiermee sluit het lokale beeld aan bij \nlandelijke ontwikkelingen, waar woningen verreweg het vaakst doelwit zijn van explosies. \nDaarmee is dit niet alleen een criminaliteitsvraagstuk, maar ook een vraagstuk van \nleefbaarheid, openbare orde en veiligheidsbeleving. \n \nDe incidenten deden zich voor in elf van de negentien wijken van Zaanstad, met een \nconcentratie in onder meer Poelenburg en Zaandam Zuid. Twaalf van de zeventien \nincidenten vonden plaats in Zaandam. Uit het gemeentelijk beeld blijkt verder dat de schade \nin dertien gevallen beperkt bleef tot het doelwit zelf, maar dat in drie gevallen ook omliggende \npanden werden geraakt. Hoewel er geen dodelijke slachtoffers vielen, hadden de incidenten \neen grote impact op bewoners, ondernemers en omwonenden. \n \nIn vijf gevallen zijn relaties gele",
+    "claims": [
+      {
+        "claim": "Van de zestien getroffen locaties betroffen veertien woningen (87%) en twee niet-woningen",
+        "verificatie": "Controleer percentage via bron, onderzoeksrapport of CBS-data",
+        "prioriteit": "HOOG",
+        "score": 75,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "(13%), namelijk een winkelpand en een horecalocatie.",
+        "verificatie": "Controleer percentage via bron, onderzoeksrapport of CBS-data",
+        "prioriteit": "HOOG",
+        "score": 75,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "Woningen als doelwit 14 (87%)",
+        "verificatie": "Controleer percentage via bron, onderzoeksrapport of CBS-data",
+        "prioriteit": "HOOG",
+        "score": 75,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "Bestuurlijke maatregelen nodig circa 50% van locaties",
+        "verificatie": "Controleer percentage via bron, onderzoeksrapport of CBS-data",
+        "prioriteit": "HOOG",
+        "score": 75,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "werken wij in 2027 aan een aanpak van explosief geweld waarin bestaande activiteiten",
+        "verificatie": "Controleer deadline via eerder raadsstuk, motie of collegebrief",
+        "prioriteit": "MIDDEL",
+        "score": 45,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "Voor het eerste deel, het gemeentelijk beeld van de explosies in 2026, is een analyse",
+        "verificatie": "Controleer deadline via eerder raadsstuk, motie of collegebrief",
+        "prioriteit": "MIDDEL",
+        "score": 45,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "uitgevoerd van 17 incidenten, waarbij is aangesloten bij de landelijke definitie van aanslagen",
+        "verificatie": "Controleer via jaarrapportage handhaving of gemeentelijke registratie",
+        "prioriteit": "MIDDEL",
+        "score": 45,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "In 2026 vonden in Zaanstad in totaal 17 aanslagen of pogingen daartoe plaats op 16",
+        "verificatie": "Controleer deadline via eerder raadsstuk, motie of collegebrief",
+        "prioriteit": "MIDDEL",
+        "score": 45,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "Aanslagen/pogingen 17 incidenten",
+        "verificatie": "Controleer via jaarrapportage handhaving of gemeentelijke registratie",
+        "prioriteit": "MIDDEL",
+        "score": 45,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "Relatie met andere explosies 5 incidenten",
+        "verificatie": "Controleer via jaarrapportage handhaving of gemeentelijke registratie",
+        "prioriteit": "MIDDEL",
+        "score": 45,
+        "bron": "code",
+        "kruischeck": null
+      }
+    ],
+    "bijgewerkt": "2026-12-16"
+  },
+  {
+    "id": "ef9e33c6-6d1f-4afc-8dbb-b2d1e6331d13",
+    "titel": "Inkoop Wmo maatwerk 2028",
+    "type": "Raadsinformatiebrief",
+    "datum": "2026-12-15",
+    "portefeuillehouder": "Karst, R.",
+    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/ef9e33c6-6d1f-4afc-8dbb-b2d1e6331d13",
+    "pdf_url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Document/ef9e33c6-6d1f-4afc-8dbb-b2d1e6331d13?documentId=9dd4922e-a509-4e7a-92cb-b2422325df68",
+    "tekst": "MOZARD ZAAKNUMMER PAGINA gemeente Zaanstad \n10733178   1/5  \n \n \nRaadsinformatiebrief1 \n \nOnderwerp Inkoop Wmo maatwerk 2028 \nPortefeuillehouder R. Karst   \nPortefeuille WMO (incl. Zorg voor ouderen, maatschappelijke opvang) en \nbuurthuizen \n \nAan de leden van de gemeenteraad Zaanstad, \n \nInleiding \nOp 10 juni 2026 bent u met een Raadsinformatiebrief (Z10240500 Raadsinformatiebrief \nAanbesteding Wmo maatwerk ) geïnformeerd over de stand van zaken rond de Wmo \nmaatwerk aanbesteding. Op 1 september heeft de wethouder R. Karst u met een \nkennisgeving op de hoogte gebracht van een wijziging in de planning rond deze aanbesteding \nen u toegezegd dat u in november uitgebreider zou worden geïnformeerd.  \n \nToelichting \nFlexibele respijtarrangementen worden per 2027 apart ingekocht  \nDe inkoop van flexibele respijtarrangementen was onderdeel van de aanbesteding inkoop \nWmo maatwerk die in 2025 is gepubliceerd voor de regio Zaanstreek-Waterland. Nadat de \ngemeenten Purmerend en Edam-Volendam de samenwerking voor de inkoop Wmo maatwerk \nbegin dit jaar hebben beëindigd, is de aanbesteding ingetrokken. Medio 2026 hebben de \ngemeenten in de regio Zaanstreek-Waterland besproken om wel gezamenlijk de flexibele \nrespijtarrangementen te contracteren per 2027. Redenen hiervoor zijn: \n• Gemeenten verstrekten een pilotsubsidie voor het Buitenhuis. Vanwege de vertraging in \nde aanbesteding wordt er inmiddels al 5 jaar subsidie verstrekt. Van een pilot is geen \nsprake meer en feitelijk is sprake van een Wmo voorziening die ingekocht moet worden. \nNog langer subsidiëren zou rechtmatigheidsknelpunten opleveren. Daarom was het zaak \nom per 2027 de dienstverlening in te kopen.  \n• Het volume van de gehele regio Zaanstreek-Waterland is nodig om de exploitatie \nkostendekkend te kunnen uitvoeren. Dat is ook de reden dat de pilot in samenwerking \nmet de regiogemeenten en het Zilveren Kruis is gestart. \n \nMet Zorgcirkel wordt per 1-1-2027 een overeenkomst gesloten voor flexibele \nrespijtarrangementen waarmee de ondersteuning aan mantelzorgers in onze regio kan \nworden voortgezet. In het contract wordt, op verzoek van Zorgcirkel, een opzegtermijn van 6 \nmaanden opgenomen.  \n \nWijzigingen inkoop 2028 \nTen opzichte van de eerder aangegeven hoofdlijnen voor de inkoop (z9025288) en het \ntoevoegen van een extra product voor huishoudelijke ondersteuning, waarover u bent \ngeïnformeerd (z10240500) zijn de voor de nieuwe inkoop de volgende belangrijkste \nwijzigingen doorgevoerd: \n• Het aantal producten voor individuele begeleiding is teruggebracht van vier naar \ntwee. Dit is een vereenvoudiging ten opzichte van de vorige aanbesteding die \nwegens voortschrijdend inzicht kon worden gemaakt.  \n• Naast twee algemene voorzieningen (voor dagbesteding en huishoudelijke \nondersteuning) zijn de producten huishoudelijke ondersteuning, begeleiding en \ndagbesteding onderverdeeld in een basisproduct en een plusproduct. In de vorige \naanbesteding ging het om producten behoudgericht en ontwikkelgericht met \nvarianten licht en zwaar. \n \n1Op deze raadsinformatiebrief volgt geen actie van de Agendacommissie. Wanneer u een onderwerp hieruit wilt \nbespreken dan kunt u dit doen door een raadsinstrument in te zetten. Bijvoorbeeld een rondvraag (primair gericht \naan het college van B&W of een agenda-initiatief (primair gericht aan de collega fracties)). Vermeld altijd in het \nraadsinstrument: wat u wilt bespreken inclusief een korte concrete toelichting.   \nMOZARD ZAAKNUMMER PAGINA gemeente Zaanstad \n10733178   2/5  \n \n \n \nMet de nieuwe productindeling is het voor de lokale teams makkelijker om aan de hand van \nhet normenkader de passende producten te bepalen. Of er een basis of een plusproduct \nnodig is hangt af van de complexiteit van de ondersteuningsbehoefte en de gewenste \ndeskundigheid van de medewerker. Bij zowel basis als plusproducten kunnen doelen en \nresultaten worden gesteld die gericht zijn op het behouden van vaardigheden van de client of \nop een ontwikkeling.  \n \n \nVoor het vervoer is een productindeling gekozen die aansluit bij de werkwijze van de \nNederlandse zorgautoriteit (Nza). Hierbij wordt onderscheid gemaakt in: \n• Soort vervoer dat wordt gebruikt (eigen vervoer, vrijwilligersvervoer of taxivervoer), \n• Of er rolstoelvervoer nodig is, individueel vervoer of groepsvervoer, \n• De afstand (in klassen). \n \n  Postcode-afstand tussen woonadres en adres dagbesteding \n  0 tot 5 \nkm \n5 tot 10 \nkm \n10 tot \n20 km \n20 tot \n30 km \n30 tot \n40 km \n>/ 40 \nkm \nVolwassen C1 C1 C2 C3 C3 C4 Gecontracteerd  \nvervoer Groep Volwassen \nrolstoel \nC1 C2 C3 C3 C4 C5 \nGecontracteerd \nvervoer \nIndividueel  \n C2 C3 C4 C4 C5 C6 \nEigen busje/auto \nzorgaanbieder \n C0 C0 C1 C2 C4 C4 \n \nAanscherpen kwaliteitseisen vanwege kostenbeheersing \nDe in te kopen producten en kwaliteitseisen zijn heroverwogen met het oog op een scherpe \nprijs-kwaliteitverhouding. Omdat de gevraagde kwaliteit van invloed op het tarief en de \nbeschikbare financiële middelen bij gemeenten beperkt zijn is gekeke",
+    "claims": [
+      {
+        "claim": "Flexibele respijtarrangementen worden per 2027 apart ingekocht",
+        "verificatie": "Controleer deadline via eerder raadsstuk, motie of collegebrief",
+        "prioriteit": "MIDDEL",
+        "score": 45,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "Wmo maatwerk die in 2025 is gepubliceerd voor de regio Zaanstreek-Waterland.",
+        "verificatie": "Controleer deadline via eerder raadsstuk, motie of collegebrief",
+        "prioriteit": "MIDDEL",
+        "score": 45,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "begin dit jaar hebben beëindigd, is de aanbesteding ingetrokken.",
+        "verificatie": "Controleer deadline via eerder raadsstuk, motie of collegebrief",
+        "prioriteit": "MIDDEL",
+        "score": 45,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "respijtarrangementen te contracteren per 2027.",
+        "verificatie": "Controleer deadline via eerder raadsstuk, motie of collegebrief",
+        "prioriteit": "MIDDEL",
+        "score": 45,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "om per 2027 de dienstverlening in te kopen.",
+        "verificatie": "Controleer deadline via eerder raadsstuk, motie of collegebrief",
+        "prioriteit": "MIDDEL",
+        "score": 45,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "Ten opzichte van de eerder aangegeven hoofdlijnen voor de inkoop (z9025288) en het",
+        "verificatie": "Controleer vergelijking via jaarrapportage, CBS of vorige collegebrief",
+        "prioriteit": "MIDDEL",
+        "score": 45,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "Dit is een vereenvoudiging ten opzichte van de vorige aanbesteding die",
+        "verificatie": "Controleer vergelijking via jaarrapportage, CBS of vorige collegebrief",
+        "prioriteit": "MIDDEL",
+        "score": 45,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "Hiertoe is de Wet vervanging abonnementstarief Wmo",
+        "verificatie": "Controleer wetsartikel of beleidsdocument via overheid.nl of gemeentearchief",
+        "prioriteit": "LAAG",
+        "score": 20,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "Deze wet vervangt het vaste abonnementstarief door een",
+        "verificatie": "Controleer wetsartikel of beleidsdocument via overheid.nl of gemeentearchief",
+        "prioriteit": "LAAG",
+        "score": 20,
+        "bron": "code",
+        "kruischeck": null
+      },
+      {
+        "claim": "jurisprudentie onder de Wet maatschappelijke ondersteuning 2015 is dus leidend.",
+        "verificatie": "Controleer wetsartikel of beleidsdocument via overheid.nl of gemeentearchief",
+        "prioriteit": "LAAG",
+        "score": 20,
+        "bron": "code",
+        "kruischeck": null
+      }
+    ],
+    "bijgewerkt": "2026-12-16"
+  },
+  {
     "id": "49732516-97d1-4553-aa8f-6e379123d801",
     "titel": "Kennisgeving wethouder De Boer: Antwoordbrief Gedeputeerde Staten op reactiebrief college n.a.v. voorgenomen besluit voorkeursvariant Variantenstudie N203 Krommenie",
     "type": "Kennisgeving",
@@ -269,7 +455,7 @@
     "pdf_url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Document/c31bd46c-c64b-416a-b159-4f3fb5a31139?documentId=258c8afa-6fda-4a87-b95d-ebd17214e830",
     "tekst": "gemeente Zaanstad  \nwethouder \nS. Onclin \n \nStadhuisplein 100 \n1506 MZ Zaandam \nPostbus 2000 \nKennisgeving \n1500 GA Zaandam \nAAN  \n \nGemeenteraad \n \nDATUM 9 december 2026 Telefoon  14 075 \n \n  www.zaanstad.nl \n \nONDERWERP Vertrek wethouder Saskia Groenewoud  \n \n   \nTer informatie van college aan de gemeenteraad \n \nHierbij informeren wij u dat wethouder Saskia Groenewoud haar functie als wethouder heeft \nneergelegd. \n \nConform de door het college vastgestelde vervangingsregeling worden haar portefeuilleonderdelen tot \nnader order waargenomen door wethouder Julie van 't Veer, met uitzondering van het onderdeel kunst \nen cultuur. Dit onderdeel wordt tot nader order waargenomen door wethouder S. Onclin. \n \nZodra er meer duidelijkheid is over de verdere invulling van de portefeuille van wethouder \nGroenewoud, wordt uw raad hierover geïnformeerd. \n \nMet vriendelijke groet, \n \ndrs. J. Hamming, burgemeester",
     "claims": [],
-    "bijgewerkt": "2026-12-15"
+    "bijgewerkt": "2026-12-16"
   },
   {
     "id": "d32215ca-ca7b-4965-af55-9bc94448d930",
@@ -374,7 +560,7 @@
     "pdf_url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Document/b32f25f3-5094-489e-a0f0-3118162cf30d?documentId=c4f5f4ef-caf7-4014-97c6-619282ae475c",
     "tekst": "MOZARD ZAAKNUMMER PAGINA gemeente Zaanstad \n10333434   1/2  \n \n \nRaadsinformatiebrief1 \n \nOnderwerp Rapport Tussenevaluatie uitvoeringsplan Bestuursopdracht Zaanstad \nNoord J&V \nPortefeuillehouder J. Hamming M. Doeves-de Boer  \nPortefeuille (specialistische) Jeugdhulp, Openbare Orde en Veiligheid  \n \nAan de leden van de gemeenteraad Zaanstad, \n \nInleiding \nNaar aanleiding van ernstige veiligheidsincidenten in Zaanstad Noord heeft het college de \nbestuursopdracht Zaanstad Noord Jeugd en Veiligheid geformuleerd. Het college heeft na \nvaststelling van deze Bestuursopdracht, in de zomer van 2024 de opdracht gegeven tot het \nopstellen van een uitvoeringsplan. In de zomer van 2025 heeft het college het uitvoeringsplan \n2025-2026 van de Bestuursopdracht Zaanstad Noord Jeugd en Veiligheid aan de raad \naangeboden. In het uitvoeringsplan is een tussenevaluatie aangekondigd. Deze is na 2025 \nuitgevoerd en de rapportage daarover opgesteld. Het college informeert bij deze de raad \ngraag over de effecten van de aanpak door het toesturen van de rapportage.  \n \nToelichting \nDe belangrijkste conclusie van de evaluatie van het uitvoeringsplan is dat de data en \ninterviews met partners laten zien dat de gepleegde inzet werkt. Dit beeld wat naar voren \nkomt uit de data en gesprekken met collega's en partners, komt overeen met de \nexemplarische gesprekken met een jongere en enkele bewoners. Er is sinds de start van het \nuitvoeringsplan meer rust in het gebied, dat verschilt wel per wijk en het blijft op hotspots nog \nwel eens onrustig. Wel zijn er bij partners zorgen over de duurzaamheid van de inzet.  \n \nNaar aanleiding van deze resultaten worden in het rapport concrete aanbevelingen voor de \ntoekomst gedaan en als overkoepelende aanbevelingen:  \n \n• Meer aandacht te hebben voor de verschillen tussen dorpen en wijken in de aanpak, \n• en daarbij Wormerveer te prioriteren, want uit de stand van zaken van de uitgevoerde \nacties blijkt dat de belangrijkste acties in Assendelft uitgevoerd zijn. Dat vertaalt zich \nook in de data waarin we zien dat de situatie in Assendelft verbeterd is terwijl we dat \nniet in Wormerveer zien. Daarbij wel de behaalde successen in Assendelft vast te \nhouden. \n• De locaties voor jongeren vast te houden.  \n• Daarnaast bevelen wij aan om ook bij een wijkgerichte aanpak de onlinewereld mee \nte nemen en ouders/verzorgers en partners daarbij te betrekken. \n \nVoor meer informatie en de concrete aanbevelingen verwijzen we graag naar het bijgevoegde \nrapport.   \n \nDraagvlak \nVoor de inwoners van Zaanstad is overlast ervaren door rondhangende jeugd een belangrijk \nonderdeel van de ervaren sociale overlast, zoals gemeten door de tweejaarlijkse \nveiligheidsmonitor. De data uit de veiligheidsmonitor en de meldingen die inwoners doen bij \npolitie en handhaving over jeugdoverlast zijn dan ook een belangrijk onderdeel van de \naangehechte evaluatie. Ook is er direct gesproken met inwoners.  \n \n \n \n1Op deze raadsinformatiebrief  volgt geen actie van de Agendacommissie. Wanneer u een onderwerp hieruit wilt \nbespreken dan kunt u dit doen door een raadsinstrument in te zetten. Bijvoorbeeld een rondvraag (primair gericht \naan het college van B&W of een agenda-initiatief (primair gericht aan de collega fracties)). Vermeld altijd in het \nraadsinstrument: wat u wilt bespreken inclusief een korte concrete toelichting.   \nMOZARD ZAAKNUMMER PAGINA gemeente Zaanstad \n10333434   2/2  \n \n \n \nFinanciële en Juridische consequenties \nN.V.T. \n \nGeheimhouding op grond van de Gemeentewet \nN.V.T. \n \nAanpak/uitvoering \nN.V.T. \n \nBetreft  \nActieve informatievoorziening \n \nBijgaande stukken \nTussenevaluatie uitvoeringsplan Bestuursopdracht Zaanstad Noord Jeugd en Veiligheid \n10333434 \nBijlage 1 – procesomschrijving tussenevaluatie Zaanstad Noord JV 2025 10333434 \nBijlage 2 – Evaluatie aanwijzing veiligheidsrisicogebieden 2024-2025 10333434 \nBijlage 3 – data tussenevaluatie Zaanstad Noord JV 2025 10333434 \nBijlage 4 – gespreksverslagen tussenevaluatie Zaanstad Noord JV 2025 10333434 \n \n \nHoogachtend, \nburgemeester en wethouders van Zaanstad, \n \ndrs. J. Hamming, burgemeester \n \nmr. L. Graaff, gemeentesecretaris \nTransactiebewijs iBabs digitale handtekening",
     "claims": [],
-    "bijgewerkt": "2026-12-15"
+    "bijgewerkt": "2026-12-16"
   },
   {
     "id": "41edb488-00ad-4c07-8e05-82e679735a81",
